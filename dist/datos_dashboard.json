@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-22",
+ "generado": "2026-11-30",
  "valoracion": {
   "fecha": "2026-10-22",
   "version_supuestos": "2026-09-23",
@@ -1029,7 +1029,7 @@
    "production_volumen": 72531.0,
    "production_nicho": 14517.0,
    "days_inventory": null,
-   "storage_deployed_gwh": 0.415,
+   "storage_deployed_gwh": 0.41500000000000004,
    "fsd_subscriptions": null,
    "revenue_total": 6350000000.0,
    "revenue_auto_segment": 5981468000.0,
@@ -1074,7 +1074,7 @@
    "production_volumen": 79837.0,
    "production_nicho": 16318.0,
    "days_inventory": 18.0,
-   "storage_deployed_gwh": 0.477,
+   "storage_deployed_gwh": 0.47700000000000004,
    "fsd_subscriptions": null,
    "revenue_total": 6303000000.0,
    "revenue_auto_segment": 5901000000.0,
@@ -1704,7 +1704,7 @@
    "production_volumen": 421371.0,
    "production_nicho": 19437.0,
    "days_inventory": 15.0,
-   "storage_deployed_gwh": 3.889,
+   "storage_deployed_gwh": 3.8890000000000002,
    "fsd_subscriptions": null,
    "revenue_total": 23329000000.0,
    "revenue_auto_segment": 21800000000.0,
@@ -3488,8 +3488,8 @@
   }
  ],
  "hitos": {
-  "version": "2026-10-22",
-  "hoy": "2026-11-22",
+  "version": "2026-11-30",
+  "hoy": "2026-11-30",
   "fecha_base_mercados": "2026-09-23",
   "hitos": [
    {
@@ -3654,7 +3654,7 @@
        "vencida_vigente": false,
        "meses_vigente_vs_primera": 71.9835728952772,
        "tipo": "minimo",
-       "meses": 70.70225872689939
+       "meses": 70.96509240246407
       },
       "deslizamiento_oficial": null,
       "fechas_prometidas": [
@@ -3674,7 +3674,7 @@
       },
       "barra": {
        "desde": "2020-12-31",
-       "hasta": "2026-11-22",
+       "hasta": "2026-11-30",
        "tipo": "retrasado",
        "invertida": false
       }
@@ -4079,9 +4079,47 @@
       }
      },
      {
+      "id": "mercado-letonia",
+      "tipo": "mercado",
+      "texto": "FSD (Supervised) autorizado en Letonia",
+      "etiqueta": "R",
+      "nota": "La CSDD letona reconoció la aprobación neerlandesa el 2026-10-26 (agencia LETA); en Europa el sistema se llama ahora Tesla Assisted Driving.",
+      "cumplido": {
+       "fecha": "2026-10-26",
+       "fuente_tipo": "oficial",
+       "fuente": "Tesla Europe en X: «Now approved in Latvia. Rollout begins soon»",
+       "enlace": "https://x.com/teslaeurope/status/2114667445223149619"
+      }
+     },
+     {
+      "id": "mercado-finlandia",
+      "tipo": "mercado",
+      "texto": "FSD (Supervised) autorizado en Finlandia",
+      "etiqueta": "R",
+      "cumplido": {
+       "fecha": "2026-11-10",
+       "fuente_tipo": "registro",
+       "fuente": "Traficom (Finlandia) reconoce la aprobación provisional neerlandesa",
+       "enlace": "https://traficom.fi/en/news/teslas-driver-assistance-system-now-permitted-finnish-roads"
+      }
+     },
+     {
+      "id": "mercado-italia",
+      "tipo": "mercado",
+      "texto": "FSD (Supervised) autorizado en Italia",
+      "etiqueta": "R",
+      "cumplido": {
+       "fecha": "2026-11-19",
+       "fuente_tipo": "registro",
+       "fuente": "Ministerio de Infraestructuras y Transportes de Italia: la Motorizzazione reconoce la aprobación provisional neerlandesa el 19-nov",
+       "enlace": "https://www.mit.gov.it/comunicazione/news/guida-assistita-libera-del-mit-al-sistema-tesla"
+      }
+     },
+     {
       "id": "homologacion-ue",
       "texto": "Homologación de FSD (Supervised) a escala de la UE",
       "etiqueta": "R",
+      "nota": "Según la prensa (E), el comité técnico TCMV examinará el expediente el 2026-12-15 con posible votación, aplazado desde el 2026-12-01 (electrive, citando a Reuters, 2026-11-26: https://www.electrive.com/2026/11/26/eu-postpones-discussion-on-tesla-assisted-driving/).",
       "cumplido": null
      }
     ],
@@ -4172,10 +4210,10 @@
      {
       "id": "mercados_nuevos",
       "nombre": "Mercados nuevos autorizados",
-      "valor": 2,
+      "valor": 5,
       "umbral": 5,
       "unidad": "mercados",
-      "cumple": false
+      "cumple": true
      }
     ],
     "cumplimiento": null,
@@ -4241,7 +4279,7 @@
        "vencida_vigente": false,
        "meses_vigente_vs_primera": 9.00205338809035,
        "tipo": "minimo",
-       "meses": 4.763860369609857
+       "meses": 5.026694045174538
       },
       "deslizamiento_oficial": {
        "primera": "2026-06-30",
@@ -4250,7 +4288,7 @@
        "vencida_vigente": true,
        "meses_vigente_vs_primera": 0.0,
        "tipo": "minimo",
-       "meses": 4.763860369609857
+       "meses": 5.026694045174538
       },
       "fechas_prometidas": [
        "2026-06-30",
@@ -4267,7 +4305,7 @@
       },
       "barra": {
        "desde": "2026-06-30",
-       "hasta": "2026-11-22",
+       "hasta": "2026-11-30",
        "tipo": "retrasado",
        "invertida": false
       }
@@ -4829,7 +4867,7 @@
      "vencida_vigente": false,
      "meses_vigente_vs_primera": 77.93018480492813,
      "tipo": "minimo",
-     "meses": 70.70225872689939
+     "meses": 70.96509240246407
     },
     "deslizamiento_oficial": null,
     "fechas_prometidas": [
@@ -4847,7 +4885,7 @@
     },
     "barra": {
      "desde": "2020-12-31",
-     "hasta": "2026-11-22",
+     "hasta": "2026-11-30",
      "tipo": "retrasado",
      "invertida": false
     }
@@ -5005,46 +5043,55 @@
       "fuente": "Musk, llamada de resultados Q2 2025 (transcripción Motley Fool)",
       "enlace": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
       "cita": "available for unsupervised personal use by the end of this year"
+     },
+     {
+      "declarada": "2026-11-13",
+      "fecha_prometida": "2026-12",
+      "fuente_tipo": "oficial",
+      "fuente": "Tesla (@robotaxi en X): pedidos de Cybercab para uso personal, entrega estimada en diciembre de 2026 en Austin; Ashok Elluswamy sobre su operación (TechCrunch)",
+      "enlace": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+      "cita": "unsupervised inside all the same geo locations as @robotaxi"
      }
     ],
     "estado": "vigente",
     "cumplimiento": null,
     "deslizamiento": {
      "primera": "2017-12-31",
-     "vigente": "2025-12-31",
-     "re_promesas": 4,
-     "vencida_vigente": true,
-     "meses_vigente_vs_primera": 96.0,
+     "vigente": "2026-12-31",
+     "re_promesas": 5,
+     "vencida_vigente": false,
+     "meses_vigente_vs_primera": 107.9917864476386,
      "tipo": "minimo",
-     "meses": 106.71047227926078
+     "meses": 106.97330595482546
     },
     "deslizamiento_oficial": {
      "primera": "2025-12-31",
-     "vigente": "2025-12-31",
-     "re_promesas": 0,
-     "vencida_vigente": true,
-     "meses_vigente_vs_primera": 0.0,
+     "vigente": "2026-12-31",
+     "re_promesas": 1,
+     "vencida_vigente": false,
+     "meses_vigente_vs_primera": 11.991786447638603,
      "tipo": "minimo",
-     "meses": 10.710472279260781
+     "meses": 10.973305954825461
     },
     "fechas_prometidas": [
      "2017-12-31",
      "2020-06-30",
      "2024-12-31",
      "2025-12-31",
-     "2025-12-31"
+     "2025-12-31",
+     "2026-12-31"
     ],
     "promesa_vigente": {
-     "declarada": "2025-07-23",
-     "fecha_prometida": "2025",
-     "fuente_tipo": "musk",
-     "fuente": "Musk, llamada de resultados Q2 2025 (transcripción Motley Fool)",
-     "enlace": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
-     "cita": "available for unsupervised personal use by the end of this year"
+     "declarada": "2026-11-13",
+     "fecha_prometida": "2026-12",
+     "fuente_tipo": "oficial",
+     "fuente": "Tesla (@robotaxi en X): pedidos de Cybercab para uso personal, entrega estimada en diciembre de 2026 en Austin; Ashok Elluswamy sobre su operación (TechCrunch)",
+     "enlace": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+     "cita": "unsupervised inside all the same geo locations as @robotaxi"
     },
     "barra": {
      "desde": "2017-12-31",
-     "hasta": "2026-11-22",
+     "hasta": "2026-11-30",
      "tipo": "retrasado",
      "invertida": false
     }
@@ -5179,7 +5226,7 @@
      "vencida_vigente": false,
      "meses_vigente_vs_primera": 23.983572895277206,
      "tipo": "minimo",
-     "meses": 10.710472279260781
+     "meses": 10.973305954825461
     },
     "deslizamiento_oficial": null,
     "fechas_prometidas": [
@@ -5198,7 +5245,7 @@
     },
     "barra": {
      "desde": "2025-12-31",
-     "hasta": "2026-11-22",
+     "hasta": "2026-11-30",
      "tipo": "retrasado",
      "invertida": false
     }
@@ -5213,8 +5260,8 @@
     },
     "minimo": {
      "n": 15,
-     "media": 26.883504449007532,
-     "mediana": 10.710472279260781
+     "media": 26.971115674195755,
+     "mediana": 10.973305954825461
     },
     "cumplidos": 10,
     "retrasados": 5,
@@ -5229,7 +5276,7 @@
     },
     "minimo": {
      "n": 12,
-     "media": 6.677618069815195,
+     "media": 6.721423682409308,
      "mediana": 7.835728952772074
     },
     "cumplidos": 10,
@@ -5284,6 +5331,14 @@
      "estado": "abierta: Audit Query AQ26002",
      "fuente": "NHTSA ODI, resumen de apertura de AQ26002",
      "enlace": "https://static.nhtsa.gov/odi/inv/2026/INOA-AQ26002-17078.pdf"
+    },
+    {
+     "id": "nhtsa-dp26010-robotaxi-zonas-escolares",
+     "texto": "NHTSA: petición de defecto por Robotaxis (Model Y y Cybercab) que superan el límite en zonas escolares activas (~1.000 vehículos)",
+     "abierta_desde": "2026-10-09",
+     "estado": "abierta: Defect Petition DP26010, pendiente de aceptar o rechazar",
+     "fuente": "NHTSA ODI, resumen de apertura de DP26010",
+     "enlace": "https://static.nhtsa.gov/odi/inv/2026/INOA-DP26010-19159.pdf"
     }
    ]
   }

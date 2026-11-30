@@ -7,7 +7,9 @@ description: Actualización mensual del cuadro de mando de Tesla. Carga y verifi
 
 Herramienta analítica basada en los supuestos del usuario; no es asesoramiento de inversión. No des recomendaciones de compra o venta.
 
-Trabaja siempre desde la raíz de este repositorio, en `master`. git existe solo en esa carpeta: nunca uses git fuera de ella ni lo inicialices en una carpeta superior.
+Trabaja siempre desde la raíz de este repositorio, en `main`, la única rama. git existe solo en esa carpeta: nunca uses git fuera de ella ni lo inicialices en una carpeta superior.
+
+Usa siempre el Python del entorno del proyecto, `.venv/bin/python` (el del sistema no tiene las dependencias). Donde abajo dice `python`, léelo así.
 
 Artifact publicado: su URL está en `.env`, en `ARTIFACT_URL` (no se sube al repositorio). Republica siempre ese. Si esta conversación no lo publicó, léelo antes con la acción `read` y publica pasándolo como `url`.
 
@@ -66,25 +68,17 @@ En cualquier mes, si el usuario lo pide, revisa las novedades de un hito concret
 4. Recuerda al usuario que suba al servidor web, con FileZilla (SFTP), `dist/web/index.html`: la versión completa que genera `construir_dashboard`, sobrescribiendo la anterior. No subas nada tú.
 5. Para el servidor local y borra los ficheros temporales que haya dejado la revisión fuera del repositorio.
 
-## 5. Commit
+## 5. Commit y publicación en GitHub
 
-`git add data dist`, más `data/assumptions.yaml` y `docs/metodologia-valoracion.md` si cambiaron. Commit `actualizacion AAAA-MM` con la línea `Co-Authored-By` que corresponda a la sesión.
-
-### Repositorio público de GitHub
-
-`master` es local y nunca se sube: sus commits llevan el correo profesional del usuario. Lo público es la rama `publico`, que se sube como `main` del remoto `origin` con un commit por actualización, firmado con el correo privado de GitHub (`GIT_PUBLIC_EMAIL` y `GIT_PUBLIC_NAME`, en `.env`).
+`main` es la única rama y es pública: se sube a `origin/main`. Sus commits van firmados con el correo noreply de GitHub, que es el `user.email` de este repositorio; si `git config user.email` devuelve otro, usa `GIT_PUBLIC_NAME` y `GIT_PUBLIC_EMAIL` de `.env` como autor y committer.
 
 1. Comprueba que nada privado ha entrado en los ficheros. Esta orden no debe devolver nada; si devuelve algo, detente y enséñaselo al usuario:
 
    ```bash
    git grep -n -I -E "claude\.ai/artifact/[A-Za-z0-9]{10}|[A-Z]:\\\\|@[a-z0-9-]+\.(es|com)\b" -- . ':!tests/fixtures' ':!.env.example'
    ```
-2. Prepara el commit público con el árbol de `master`, sin subirlo:
-
-   ```bash
-   export GIT_AUTHOR_NAME="$(grep '^GIT_PUBLIC_NAME=' .env | cut -d= -f2- | tr -d '\r')" GIT_AUTHOR_EMAIL="$(grep '^GIT_PUBLIC_EMAIL=' .env | cut -d= -f2- | tr -d '\r')" && export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL" && git branch -f publico "$(git commit-tree 'master^{tree}' -p publico -m 'actualizacion AAAA-MM')"
-   ```
-3. Pregunta al usuario si lo subes. Solo con su sí: `git push origin publico:main`. Nunca `git push` de `master` ni con `--force`.
+2. `git add data dist`, más `data/assumptions.yaml`, `data/milestones.yaml` y `docs/metodologia-valoracion.md` si cambiaron. Commit `actualizacion AAAA-MM` con la línea `Co-Authored-By` que corresponda a la sesión.
+3. Pregunta al usuario si lo subes. Solo con su sí: `git pull --ff-only origin main` y `git push origin main`. Nunca con `--force`.
 4. Cada push a `main` despliega solo en Vercel (proyecto `tesla-dashboard`, sirve `dist/web` sin compilar, en abierto): https://tesla-dashboard-lovat.vercel.app. Comprueba que responde 200 con la cabecera nueva.
 
 ## 6. Resumen para el usuario

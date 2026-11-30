@@ -3,7 +3,7 @@
 # Criterio de fuente_tipo: cartas, 10-Q/10-K, cuentas oficiales de Tesla y directivos
 # distintos de Musk -> oficial; declaraciones de Musk (llamadas, eventos, X) -> musk;
 # reguladores -> registro; prensa -> tercero.
-version: "2026-10-22"
+version: "2026-11-30"
 
 hitos:
   - id: robotaxi-escala
@@ -333,9 +333,38 @@ hitos:
           fuente_tipo: oficial
           fuente: "Tesla Q3 2026 Update: aprobaciones en Croacia, Eslovenia, Chequia y Eslovaquia"
           enlace: "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+      - id: mercado-letonia
+        tipo: mercado
+        texto: "FSD (Supervised) autorizado en Letonia"
+        etiqueta: R
+        nota: "La CSDD letona reconoció la aprobación neerlandesa el 2026-10-26 (agencia LETA); en Europa el sistema se llama ahora Tesla Assisted Driving."
+        cumplido:
+          fecha: "2026-10-26"
+          fuente_tipo: oficial
+          fuente: "Tesla Europe en X: «Now approved in Latvia. Rollout begins soon»"
+          enlace: "https://x.com/teslaeurope/status/2114667445223149619"
+      - id: mercado-finlandia
+        tipo: mercado
+        texto: "FSD (Supervised) autorizado en Finlandia"
+        etiqueta: R
+        cumplido:
+          fecha: "2026-11-10"
+          fuente_tipo: registro
+          fuente: "Traficom (Finlandia) reconoce la aprobación provisional neerlandesa"
+          enlace: "https://traficom.fi/en/news/teslas-driver-assistance-system-now-permitted-finnish-roads"
+      - id: mercado-italia
+        tipo: mercado
+        texto: "FSD (Supervised) autorizado en Italia"
+        etiqueta: R
+        cumplido:
+          fecha: "2026-11-19"
+          fuente_tipo: registro
+          fuente: "Ministerio de Infraestructuras y Transportes de Italia: la Motorizzazione reconoce la aprobación provisional neerlandesa el 19-nov"
+          enlace: "https://www.mit.gov.it/comunicazione/news/guida-assistita-libera-del-mit-al-sistema-tesla"
       - id: homologacion-ue
         texto: "Homologación de FSD (Supervised) a escala de la UE"
         etiqueta: R
+        nota: "Según la prensa (E), el comité técnico TCMV examinará el expediente el 2026-12-15 con posible votación, aplazado desde el 2026-12-01 (electrive, citando a Reuters, 2026-11-26: https://www.electrive.com/2026/11/26/eu-postpones-discussion-on-tesla-assisted-driving/)."
         cumplido: null
     requeridos: []
     promesas:   # promesas sobre autorizacion fuera de Norteamerica (sobre todo Europa)
@@ -671,6 +700,12 @@ historial:
         fuente: "Musk, llamada de resultados Q2 2025 (transcripción Motley Fool)"
         enlace: "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/"
         cita: "available for unsupervised personal use by the end of this year"
+      - declarada: "2026-11-13"
+        fecha_prometida: "2026-12"
+        fuente_tipo: oficial
+        fuente: "Tesla (@robotaxi en X): pedidos de Cybercab para uso personal, entrega estimada en diciembre de 2026 en Austin; Ashok Elluswamy sobre su operación (TechCrunch)"
+        enlace: "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/"
+        cita: "unsupervised inside all the same geo locations as @robotaxi"
     estado: vigente
     cumplimiento: null
 
@@ -766,3 +801,9 @@ transversal:
       estado: "abierta: Audit Query AQ26002"
       fuente: "NHTSA ODI, resumen de apertura de AQ26002"
       enlace: "https://static.nhtsa.gov/odi/inv/2026/INOA-AQ26002-17078.pdf"
+    - id: nhtsa-dp26010-robotaxi-zonas-escolares
+      texto: "NHTSA: petición de defecto por Robotaxis (Model Y y Cybercab) que superan el límite en zonas escolares activas (~1.000 vehículos)"
+      abierta_desde: "2026-10-09"
+      estado: "abierta: Defect Petition DP26010, pendiente de aceptar o rechazar"
+      fuente: "NHTSA ODI, resumen de apertura de DP26010"
+      enlace: "https://static.nhtsa.gov/odi/inv/2026/INOA-DP26010-19159.pdf"
